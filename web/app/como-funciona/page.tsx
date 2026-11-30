@@ -5,7 +5,7 @@ import { leerObservatorio } from '@/lib/observatorio';
 import './como.css';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Cómo funciona' };
+export const metadata = { title: 'Cómo funciona · Impacto EIRA' };
 const repo = 'https://github.com/ForestKeeperIO/nerdearla-hack/commit/';
 
 export default async function ComoFunciona() {
